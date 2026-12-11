@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: getting-started.ko.md
+permalink: /ko/articles/getting-started/index.md
+---

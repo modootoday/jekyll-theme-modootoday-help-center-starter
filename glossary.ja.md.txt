@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: glossary.ja.md
+permalink: /ja/glossary/index.md
+---

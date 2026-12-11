@@ -1,0 +1,8 @@
+# Korean footer.
+columns:
+  - title: 도움말
+    items:
+      - {title: 용어집, url: /ko/glossary/}
+      - {title: 문의, url: /ko/contact/}
+      - {title: 검색, url: /ko/search/}
+copyright: © Example Help

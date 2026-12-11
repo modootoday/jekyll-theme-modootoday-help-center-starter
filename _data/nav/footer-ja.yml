@@ -1,0 +1,8 @@
+# Japanese footer.
+columns:
+  - title: ヘルプ
+    items:
+      - {title: 用語集, url: /ja/glossary/}
+      - {title: お問い合わせ, url: /ja/contact/}
+      - {title: 検索, url: /ja/search/}
+copyright: © Example Help

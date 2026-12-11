@@ -1,0 +1,8 @@
+# The site footer: link columns and a copyright line (footer-ko.yml and footer-ja.yml for the other languages).
+columns:
+  - title: Help
+    items:
+      - {title: Glossary, url: /glossary/}
+      - {title: Contact, url: /contact/}
+      - {title: Search, url: /search/}
+copyright: © Example Help
