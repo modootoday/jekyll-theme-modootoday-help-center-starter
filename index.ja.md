@@ -4,6 +4,7 @@ permalink: /ja/
 title: ヘルプセンター
 description: Example App についての答えを探す場所です。ここでトピックを選ぶと、必要な手順を英語、韓国語、日本語で読めます。
 layout: hub
+pagination: false
 cards:
   - {title: "はじめに", text: "アカウントと最初のプロジェクトを設定します。", url: /ja/articles/getting-started/}
   - {title: "アカウントと支払い", text: "プラン、メールアドレス、パスワードを変更します。", url: /ja/articles/account/}
