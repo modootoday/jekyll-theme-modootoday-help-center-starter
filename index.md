@@ -2,6 +2,7 @@
 title: Help center
 description: "Answers about Example App: start here, pick a topic and find the steps you need, in English, Korean or Japanese."
 layout: hub
+pagination: false
 cards:
   - {title: "Getting started", text: "Set up your account and your first project.", url: /articles/getting-started/}
   - {title: "Account and billing", text: "Change your plan, your email or your password.", url: /articles/account/}
