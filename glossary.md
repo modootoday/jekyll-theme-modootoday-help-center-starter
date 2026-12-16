@@ -8,4 +8,4 @@ terms:
   - {term: "Workspace", text: "All the projects of one company, billed together."}
   - {term: "Export", text: "A ZIP file of a project's data."}
 ---
-Terms are sorted for you.
+Each term has its own link, so you can share a single definition.

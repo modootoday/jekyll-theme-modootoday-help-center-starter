@@ -5,4 +5,9 @@ columns:
       - {title: 用語集, url: /ja/glossary/}
       - {title: お問い合わせ, url: /ja/contact/}
       - {title: 検索, url: /ja/search/}
+  - title: トピック
+    items:
+      - {title: はじめに, url: /ja/articles/getting-started/}
+      - {title: アカウントと支払い, url: /ja/articles/account/}
+      - {title: よくある質問, url: /ja/faq/}
 copyright: © Example Help

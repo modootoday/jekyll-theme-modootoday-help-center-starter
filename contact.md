@@ -1,8 +1,9 @@
 ---
 title: Contact
-description: Could not find the answer? Write to support by email; we reply within one working day, in English, Korean or Japanese.
+description: Could not find the answer? Write to support by email or with the form below; we reply within one working day, in English, Korean or Japanese.
 layout: contact
 contacts:
-  - {label: Email, value: support@example.com, url: "mailto:support@example.com"}
+  - {label: Support, value: support@example.com, url: "mailto:support@example.com"}
+form: {action: "https://forms.example.com/contact"}
 ---
-We reply within one working day.
+This demo form goes nowhere.
