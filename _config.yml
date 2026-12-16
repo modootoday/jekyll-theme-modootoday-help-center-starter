@@ -11,6 +11,8 @@ exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # The share image link previews show when a page sets none (1200x630).
+  og_image: {path: /assets/images/og.webp, alt: "Example Help, a help center in English, Korean and Japanese", width: 1200, height: 630}
   # English pages, with Korean and Japanese translations beside them (page.ko.md, page.ja.md), and a switcher.
   languages: [en, ko, ja]
   language_switcher: header
