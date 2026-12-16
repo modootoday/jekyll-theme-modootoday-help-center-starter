@@ -5,4 +5,9 @@ columns:
       - {title: 용어집, url: /ko/glossary/}
       - {title: 문의, url: /ko/contact/}
       - {title: 검색, url: /ko/search/}
+  - title: 주제
+    items:
+      - {title: 시작하기, url: /ko/articles/getting-started/}
+      - {title: 계정과 결제, url: /ko/articles/account/}
+      - {title: 자주 묻는 질문, url: /ko/faq/}
 copyright: © Example Help

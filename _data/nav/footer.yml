@@ -5,4 +5,9 @@ columns:
       - {title: Glossary, url: /glossary/}
       - {title: Contact, url: /contact/}
       - {title: Search, url: /search/}
+  - title: Topics
+    items:
+      - {title: Getting started, url: /articles/getting-started/}
+      - {title: Account and billing, url: /articles/account/}
+      - {title: Questions, url: /faq/}
 copyright: © Example Help

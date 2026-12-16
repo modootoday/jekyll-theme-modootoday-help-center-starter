@@ -1,0 +1,13 @@
+# Arabic footer, for the Arabic 404 page; the links lead to the English pages.
+columns:
+  - title: المساعدة
+    items:
+      - {title: مسرد المصطلحات, url: /glossary/}
+      - {title: اتصل بنا, url: /contact/}
+      - {title: البحث, url: /search/}
+  - title: المواضيع
+    items:
+      - {title: البدء, url: /articles/getting-started/}
+      - {title: الحساب والفوترة, url: /articles/account/}
+      - {title: الأسئلة الشائعة, url: /faq/}
+copyright: © Example Help
