@@ -16,5 +16,8 @@ modootoday:
   # English pages, with Korean and Japanese translations beside them (page.ko.md, page.ja.md), and a switcher.
   languages: [en, ko, ja]
   language_switcher: header
+  backlinks: true
+  backlinks_graph: true
+  link_preview: true
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}
