@@ -11,8 +11,6 @@ sources:
 
 This guide walks through creating your first [project](/glossary/#project) and bringing your team into Example App.
 
-![Four-step support workflow: search articles, set up your project, troubleshoot common issues, and contact support.](../../assets/images/support-workflow.svg)
-
 ## 1. Create your account
 
 1. Sign up with your work email address.
@@ -33,6 +31,10 @@ This guide walks through creating your first [project](/glossary/#project) and b
 1. Open **Members** inside the project.
 2. Select **Invite member**, enter each teammate's email address, and choose a role (**Viewer**, **Editor**, or **Admin**).
 3. Ask teammates to accept the link from their inbox; pending invitations remain valid for seven days.
+
+## Support workflow
+
+![Four-step support workflow: search articles, set up your project, troubleshoot common issues, and contact support.](../../assets/images/support-workflow.svg)
 
 ## Next steps
 
