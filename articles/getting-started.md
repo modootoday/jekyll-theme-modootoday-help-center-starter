@@ -11,7 +11,7 @@ sources:
 
 This guide walks through creating your first [project](/glossary/#project) and bringing your team into Example App.
 
-<img src="../../assets/images/support-workflow.svg" alt="Four-step support workflow: search articles, set up your project, troubleshoot common issues, and contact support." width="840" height="240">
+![Four-step support workflow: search articles, set up your project, troubleshoot common issues, and contact support.](../../assets/images/support-workflow.svg)
 
 ## 1. Create your account
 

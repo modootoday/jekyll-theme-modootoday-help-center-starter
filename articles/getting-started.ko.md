@@ -13,7 +13,7 @@ sources:
 
 이 가이드는 Example App에서 첫 [프로젝트](/ko/glossary/#project)를 만들고 팀원을 초대하는 과정을 안내합니다.
 
-<img src="../../../assets/images/support-workflow.svg" alt="4단계 지원 흐름: 문서 검색, 프로젝트 설정, 문제 해결, 지원팀 문의." width="840" height="240">
+![4단계 지원 흐름: 문서 검색, 프로젝트 설정, 문제 해결, 지원팀 문의.](../../../assets/images/support-workflow.svg)
 
 ## 1. 계정 만들기
 
