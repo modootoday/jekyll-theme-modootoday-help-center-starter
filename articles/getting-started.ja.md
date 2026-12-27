@@ -13,7 +13,7 @@ sources:
 
 このガイドでは、Example App で最初の[プロジェクト](/ja/glossary/#project)を作成し、チームを招待する手順を説明します。
 
-<img src="../../../assets/images/support-workflow.svg" alt="4 ステップのサポート手順: 記事の検索、プロジェクト設定、トラブルシューティング、サポートへのお問い合わせ。" width="840" height="240">
+![4 ステップのサポート手順: 記事の検索、プロジェクト設定、トラブルシューティング、サポートへのお問い合わせ。](../../../assets/images/support-workflow.svg)
 
 ## 1. アカウントを作成する
 
