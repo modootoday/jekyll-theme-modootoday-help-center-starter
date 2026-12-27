@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Example Help support workflow</title>
+  <desc id="wf-desc">Four-step support workflow from searching articles and setting up a project to troubleshooting issues and contacting support.</desc>
+  <rect x="0" y="0" width="840" height="240" rx="12" fill="#faf9f7"/>
+  <rect x="0" y="232" width="840" height="8" rx="0" fill="#a93b1f"/>
+
+  <text x="36" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#a93b1f">SUPPORT WORKFLOW</text>
+  <text x="804" y="42" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">EN / KO / JA</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="68" width="168" height="128" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <circle cx="64" cy="96" r="14" fill="#a93b1f"/>
+  <text x="64" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">1</text>
+  <text x="52" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Search</text>
+  <text x="52" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">Query articles, FAQ,</text>
+  <text x="52" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">and glossary terms.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="208" y1="132" x2="230" y2="132" stroke="#a93b1f" stroke-width="2"/>
+  <polygon points="236,132 227,126 227,138" fill="#a93b1f"/>
+
+  <!-- Step 2 -->
+  <rect x="236" y="68" width="168" height="128" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <circle cx="264" cy="96" r="14" fill="#a93b1f"/>
+  <text x="264" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">2</text>
+  <text x="252" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Set up</text>
+  <text x="252" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">Create your project</text>
+  <text x="252" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">and invite members.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="408" y1="132" x2="430" y2="132" stroke="#a93b1f" stroke-width="2"/>
+  <polygon points="436,132 427,126 427,138" fill="#a93b1f"/>
+
+  <!-- Step 3 -->
+  <rect x="436" y="68" width="168" height="128" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <circle cx="464" cy="96" r="14" fill="#a93b1f"/>
+  <text x="464" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">3</text>
+  <text x="452" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Troubleshoot</text>
+  <text x="452" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">Check sign-in, invites,</text>
+  <text x="452" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">exports, and billing.</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="608" y1="132" x2="630" y2="132" stroke="#a93b1f" stroke-width="2"/>
+  <polygon points="636,132 627,126 627,138" fill="#a93b1f"/>
+
+  <!-- Step 4 -->
+  <rect x="636" y="68" width="168" height="128" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+  <circle cx="664" cy="96" r="14" fill="#1c1917"/>
+  <text x="664" y="101" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">4</text>
+  <text x="652" y="136" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1c1917">Contact</text>
+  <text x="652" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">Send diagnostics for</text>
+  <text x="652" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#57534e">one-business-day reply.</text>
+</svg>

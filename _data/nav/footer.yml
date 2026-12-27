@@ -9,5 +9,6 @@ columns:
     items:
       - {title: Getting started, url: /articles/getting-started/}
       - {title: Account and billing, url: /articles/account/}
+      - {title: Troubleshooting, url: /articles/troubleshooting/}
       - {title: Questions, url: /faq/}
 copyright: © Example Help

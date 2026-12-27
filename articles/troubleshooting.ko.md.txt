@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: troubleshooting.ko.md
+permalink: /ko/articles/troubleshooting/index.md
+---

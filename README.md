@@ -34,13 +34,13 @@ bundle exec jekyll serve
 | Feature | Setting |
 |---|---|
 | `preset` | `default` |
-| `csp` | `default` |
-| `schema.strict` | `off` |
-| `search` | `builtin` |
-| `pwa` | `off` |
-| `print` | `off` |
+| `csp` | `strict` |
+| `schema.strict` | `on` |
+| `search` | `builtin + hybrid` |
+| `pwa` | `on` |
+| `print` | `on` |
 | `feeds` | `auto` |
-| `.well-known` | `off` |
+| `.well-known` | `included` |
 | `languages` | `en, ko, ja` |
 
 ## 5-minute launch checklist
@@ -63,9 +63,11 @@ bundle exec jekyll serve
 Every page has a Markdown twin at `<page>/index.md`. After adding, renaming or deleting a page, sync stubs, build and check:
 
 ```sh
-bundle exec modootoday-stubs . --twins --write
+bundle exec modootoday-stubs . --twins --pwa --write
+bundle exec modootoday-stubs . --search-vectors --write
 bundle exec jekyll build
 bundle exec modootoday-check . _site --twins --github-pages
+bundle exec modootoday-stubs . --search-vectors --check
 ```
 
 ## Languages
