@@ -7,17 +7,29 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  # Strict Content Security Policy and Schema.org validation.
+  csp: strict
+  schema: {strict: true}
   # The share image link previews show when a page sets none (1200x630).
   og_image: {path: /assets/images/og.webp, alt: "Example Help, a help center in English, Korean and Japanese", width: 1200, height: 630}
+  # Command-palette and deterministic hybrid vector search.
+  search: {palette: true, hybrid: true}
+  # Offline-capable Progressive Web App manifest and service worker.
+  pwa: {enabled: true, short_name: "Help Center"}
+  # Print-friendly stylesheet for articles and troubleshooting checklists.
+  print: true
   # English pages, with Korean and Japanese translations beside them (page.ko.md, page.ja.md), and a switcher.
   languages: [en, ko, ja]
   language_switcher: header
   backlinks: true
   backlinks_graph: true
   link_preview: true
+  doc_reading_time: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc}}

@@ -9,5 +9,6 @@ columns:
     items:
       - {title: 시작하기, url: /ko/articles/getting-started/}
       - {title: 계정과 결제, url: /ko/articles/account/}
+      - {title: 문제 해결, url: /ko/articles/troubleshooting/}
       - {title: 자주 묻는 질문, url: /ko/faq/}
 copyright: © Example Help
