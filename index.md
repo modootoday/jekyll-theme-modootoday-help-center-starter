@@ -12,5 +12,3 @@ cards:
   - {title: "Contact", text: "Write to us when the answer is not here.", url: /contact/}
 ---
 Pick a topic above, or search in the header.
-
-![Help center banner featuring instant search bar and three multilingual topic cards](assets/images/hero.svg#light)
